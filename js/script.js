@@ -471,7 +471,7 @@ const bubbleSteps = [
     "Ketuk lagii",
     "Dikit lagiii",
     "Siap-siapp.. 3...2...1...",
-    "YAAAY! HAPPY BIRTHDAY SAYANGG!🎉"
+    "YAAAY! HAPPY BIRTHDAY!🎉"
 ];
 
 const emojiSteps = ["🎁", "🎁", "🎁", "🎁", "🎁", "🎉"];
@@ -579,7 +579,7 @@ function handleGiftTap(e) {
     // Aktifkan izin audio browser pada interaksi pertama user
     try {
         getAudioContext();
-    } catch (err) {}
+    } catch (err) { }
 
     for (let i = 0; i < 5; i++) {
         setTimeout(() => {
